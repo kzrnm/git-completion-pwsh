@@ -103,8 +103,8 @@ This module is a PowerShell port of [git-completion.bash Commit: f6f2cf39ea21d11
 - Add completion information in tooltips
 - Include commit hash completion for some completions
 - Completions
-  - branch: `--column`
+  - branch: `--column={options}`
   - config: Add [value completions](src/Complete/SubCommand/Config.ps1)
   - stash: Complete modified files
   - status: Fix completion with `--ignored`
-  - tag: `--column`
+  - tag: `--column={options}`
